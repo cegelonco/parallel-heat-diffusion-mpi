@@ -1,0 +1,5 @@
+decomp=serial case=V P=1 N=16 steps=64 r=0.2 T=0.05 t_total=0.000318618 t_comp=0.000318618 t_comm=0 err_inf=0.00166337050329 err_l2h=0.000831685251643
+decomp=serial case=V P=1 N=32 steps=256 r=0.2 T=0.05 t_total=0.000351864 t_comp=0.000351864 t_comm=0 err_inf=0.00041418242671 err_l2h=0.000207091213355
+decomp=serial case=V P=1 N=64 steps=1024 r=0.2 T=0.05 t_total=0.007087961 t_comp=0.007087961 t_comm=0 err_inf=0.000103442487814 err_l2h=5.1721243907e-05
+decomp=serial case=V P=1 N=128 steps=4096 r=0.2 T=0.05 t_total=0.113626833 t_comp=0.113626833 t_comm=0 err_inf=2.58541870065e-05 err_l2h=1.29270935042e-05
+decomp=serial case=V P=1 N=256 steps=16384 r=0.2 T=0.05 t_total=2.142481429 t_comp=2.142481429 t_comm=0 err_inf=6.46314472103e-06 err_l2h=3.23157236442e-06

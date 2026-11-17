@@ -1,0 +1,5 @@
+pair,bytes,repeats,roundtrip_ms,oneway_ms
+node1-node1,8,100,0.00062544,0.00031272
+node1-node2,8,100,154.484,77.2418
+node1-node3,8,100,143.836,71.9181
+node2-node3,8,100,123.443,61.7213

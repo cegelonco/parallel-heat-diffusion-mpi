@@ -1,0 +1,28 @@
+
+PART 0 - CLUSTER HARDWARE
+
+Machine 1: heat-node1
+CPU: Intel Core i7-4710HQ @ 2.50 GHz
+Virtual CPUs: 2
+RAM: 3.8 GiB
+OS: Ubuntu Server 24.04 LTS
+OpenMPI: 4.1.6
+
+Machine 2: heat-node2
+CPU: To complete
+Virtual CPUs: To complete
+RAM: To complete
+OS: Ubuntu Server 24.04 LTS
+OpenMPI: 4.1.6 (verify)
+
+Machine 3: heat-node3
+CPU: To complete
+Virtual CPUs: To complete
+RAM: To complete
+OS: Ubuntu Server 24.04 LTS
+OpenMPI: 4.1.6 (verify)
+
+Network: Tailscale
+MPI communication: TCP
+Observed connections: DERP relays
+
