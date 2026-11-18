@@ -1,0 +1,79 @@
+decomp=serial case=1 P=1 N=10 steps=20 r=0.2 T=0.04 t_total=3.123e-06 t_comp=3.123e-06 t_comm=0
+Testing Case=1 N=10 P=1
+decomp=blocks case=1 P=1 N=10 Px=1 Py=1 steps=20 r=0.2 T=0.04 t_total=6.149e-06 t_comp=2.906e-06 t_comm=2.048e-06
+PASS: Case=1 N=10 P=1
+Testing Case=1 N=10 P=2
+decomp=blocks case=1 P=2 N=10 Px=1 Py=2 steps=20 r=0.2 T=0.04 t_total=6.5385e-05 t_comp=1.93e-06 t_comm=6.2167e-05
+PASS: Case=1 N=10 P=2
+Testing Case=1 N=10 P=3
+decomp=blocks case=1 P=3 N=10 Px=1 Py=3 steps=20 r=0.2 T=0.04 t_total=0.001090507 t_comp=1.565e-06 t_comm=0.001087393
+PASS: Case=1 N=10 P=3
+Testing Case=1 N=10 P=4
+decomp=blocks case=1 P=4 N=10 Px=2 Py=2 steps=20 r=0.2 T=0.04 t_total=0.000676938 t_comp=5.0301e-05 t_comm=0.000625163
+PASS: Case=1 N=10 P=4
+decomp=serial case=2 P=1 N=10 steps=20 r=0.2 T=0.04 t_total=2.246e-06 t_comp=2.246e-06 t_comm=0
+Testing Case=2 N=10 P=1
+decomp=blocks case=2 P=1 N=10 Px=1 Py=1 steps=20 r=0.2 T=0.04 t_total=5.902e-06 t_comp=3e-06 t_comm=1.711e-06
+PASS: Case=2 N=10 P=1
+Testing Case=2 N=10 P=2
+decomp=blocks case=2 P=2 N=10 Px=1 Py=2 steps=20 r=0.2 T=0.04 t_total=3.2609e-05 t_comp=1.93e-06 t_comm=2.9603e-05
+PASS: Case=2 N=10 P=2
+Testing Case=2 N=10 P=3
+decomp=blocks case=2 P=3 N=10 Px=1 Py=3 steps=20 r=0.2 T=0.04 t_total=0.000178837 t_comp=1.546e-06 t_comm=0.000175804
+PASS: Case=2 N=10 P=3
+Testing Case=2 N=10 P=4
+decomp=blocks case=2 P=4 N=10 Px=2 Py=2 steps=20 r=0.2 T=0.04 t_total=0.001319889 t_comp=1.666e-06 t_comm=0.001316257
+PASS: Case=2 N=10 P=4
+decomp=serial case=V P=1 N=10 steps=20 r=0.2 T=0.04 t_total=2.335e-06 t_comp=2.335e-06 t_comm=0 err_inf=0.00418981536159 err_l2h=0.0020949076808
+Testing Case=V N=10 P=1
+decomp=blocks case=V P=1 N=10 Px=1 Py=1 steps=20 r=0.2 T=0.04 t_total=6.089e-06 t_comp=3.006e-06 t_comm=1.811e-06 err_inf=0.00418981536159 err_l2h=0.0020949076808
+PASS: Case=V N=10 P=1
+Testing Case=V N=10 P=2
+decomp=blocks case=V P=2 N=10 Px=1 Py=2 steps=20 r=0.2 T=0.04 t_total=0.000107775 t_comp=6.691e-06 t_comm=9.7752e-05 err_inf=0.00418981536159 err_l2h=0.0020949076808
+PASS: Case=V N=10 P=2
+Testing Case=V N=10 P=3
+decomp=blocks case=V P=3 N=10 Px=1 Py=3 steps=20 r=0.2 T=0.04 t_total=0.000194296 t_comp=1.513e-06 t_comm=0.00019133 err_inf=0.00418981536159 err_l2h=0.0020949076808
+PASS: Case=V N=10 P=3
+Testing Case=V N=10 P=4
+decomp=blocks case=V P=4 N=10 Px=2 Py=2 steps=20 r=0.2 T=0.04 t_total=0.000417873 t_comp=1.609e-06 t_comm=0.000414755 err_inf=0.00418981536159 err_l2h=0.0020949076808
+PASS: Case=V N=10 P=4
+decomp=serial case=1 P=1 N=11 steps=20 r=0.2 T=0.0330578512397 t_total=2.77e-06 t_comp=2.77e-06 t_comm=0
+Testing Case=1 N=11 P=1
+decomp=blocks case=1 P=1 N=11 Px=1 Py=1 steps=20 r=0.2 T=0.0330578512397 t_total=6.456e-06 t_comp=3.547e-06 t_comm=1.66e-06
+PASS: Case=1 N=11 P=1
+Testing Case=1 N=11 P=2
+decomp=blocks case=1 P=2 N=11 Px=1 Py=2 steps=20 r=0.2 T=0.0330578512397 t_total=3.9269e-05 t_comp=2.089e-06 t_comm=3.5921e-05
+PASS: Case=1 N=11 P=2
+Testing Case=1 N=11 P=3
+decomp=blocks case=1 P=3 N=11 Px=1 Py=3 steps=20 r=0.2 T=0.0330578512397 t_total=0.000780551 t_comp=1.925e-06 t_comm=0.000777732
+PASS: Case=1 N=11 P=3
+Testing Case=1 N=11 P=4
+decomp=blocks case=1 P=4 N=11 Px=2 Py=2 steps=20 r=0.2 T=0.0330578512397 t_total=0.026600349 t_comp=3.402e-06 t_comm=0.026595226
+PASS: Case=1 N=11 P=4
+decomp=serial case=2 P=1 N=11 steps=20 r=0.2 T=0.0330578512397 t_total=2.924e-06 t_comp=2.924e-06 t_comm=0
+Testing Case=2 N=11 P=1
+decomp=blocks case=2 P=1 N=11 Px=1 Py=1 steps=20 r=0.2 T=0.0330578512397 t_total=0.000440565 t_comp=0.00043361 t_comm=3.245e-06
+PASS: Case=2 N=11 P=1
+Testing Case=2 N=11 P=2
+decomp=blocks case=2 P=2 N=11 Px=1 Py=2 steps=20 r=0.2 T=0.0330578512397 t_total=8.4054e-05 t_comp=5.403e-06 t_comm=7.5309e-05
+PASS: Case=2 N=11 P=2
+Testing Case=2 N=11 P=3
+decomp=blocks case=2 P=3 N=11 Px=1 Py=3 steps=20 r=0.2 T=0.0330578512397 t_total=0.000522236 t_comp=1.935e-06 t_comm=0.000518991
+PASS: Case=2 N=11 P=3
+Testing Case=2 N=11 P=4
+decomp=blocks case=2 P=4 N=11 Px=2 Py=2 steps=20 r=0.2 T=0.0330578512397 t_total=0.001024654 t_comp=1.878e-06 t_comm=0.001021427
+PASS: Case=2 N=11 P=4
+decomp=serial case=V P=1 N=11 steps=20 r=0.2 T=0.0330578512397 t_total=2.779e-06 t_comp=2.779e-06 t_comm=0 err_inf=0.00320926691592 err_l2h=0.00163780475824
+Testing Case=V N=11 P=1
+decomp=blocks case=V P=1 N=11 Px=1 Py=1 steps=20 r=0.2 T=0.0330578512397 t_total=9.226e-06 t_comp=5.046e-06 t_comm=2.326e-06 err_inf=0.00320926691592 err_l2h=0.00163780475824
+PASS: Case=V N=11 P=1
+Testing Case=V N=11 P=2
+decomp=blocks case=V P=2 N=11 Px=1 Py=2 steps=20 r=0.2 T=0.0330578512397 t_total=8.7145e-05 t_comp=5.355e-06 t_comm=7.8649e-05 err_inf=0.00320926691592 err_l2h=0.00163780475824
+PASS: Case=V N=11 P=2
+Testing Case=V N=11 P=3
+decomp=blocks case=V P=3 N=11 Px=1 Py=3 steps=20 r=0.2 T=0.0330578512397 t_total=0.001231531 t_comp=1.921e-06 t_comm=0.001227954 err_inf=0.00320926691592 err_l2h=0.00163780475824
+PASS: Case=V N=11 P=3
+Testing Case=V N=11 P=4
+decomp=blocks case=V P=4 N=11 Px=2 Py=2 steps=20 r=0.2 T=0.0330578512397 t_total=0.000727423 t_comp=1.711e-06 t_comm=0.000724127 err_inf=0.00320926691592 err_l2h=0.00163780475824
+PASS: Case=V N=11 P=4
+ALL 24 LOCAL BLOCK TESTS PASSED
