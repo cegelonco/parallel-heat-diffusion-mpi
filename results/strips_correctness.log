@@ -1,0 +1,17 @@
+Testing Case=1 N=16 P=1 Steps=20
+decomp=serial case=1 P=1 N=16 steps=20 r=0.2 T=0.015625 t_total=6.013e-06 t_comp=6.013e-06 t_comm=0
+decomp=strips case=1 P=1 N=16 steps=20 r=0.2 T=0.015625 t_total=9.283e-06 t_comp=6.848e-06 t_comm=1.225e-06
+PASS: Case=1 N=16 P=1
+Testing Case=2 N=8 P=2 Steps=1
+decomp=serial case=2 P=1 N=8 steps=1 r=0.2 T=0.003125 t_total=2.52e-07 t_comp=2.52e-07 t_comm=0
+decomp=strips case=2 P=2 N=8 steps=1 r=0.2 T=0.003125 t_total=0.274154143 t_comp=5.28000000055e-07 t_comm=0.274153016
+PASS: Case=2 N=8 P=2
+Testing Case=V N=11 P=3 Steps=5
+decomp=serial case=V P=1 N=11 steps=5 r=0.2 T=0.00826446280992 t_total=9.15e-07 t_comp=9.15e-07 t_comm=0 err_inf=0.00131195038941 err_l2h=0.0006695356437
+decomp=strips case=V P=3 N=11 steps=5 r=0.2 T=0.00826446280992 t_total=2.254774019 t_comp=2.15600000009e-06 t_comm=2.254768462 err_inf=0.00131195038941 err_l2h=0.0006695356437
+PASS: Case=V N=11 P=3
+Testing Case=2 N=10 P=4 Steps=5
+decomp=serial case=2 P=1 N=10 steps=5 r=0.2 T=0.01 t_total=8.02e-07 t_comp=8.02e-07 t_comm=0
+decomp=strips case=2 P=4 N=10 steps=5 r=0.2 T=0.01 t_total=117.359847712 t_comp=1.10820000008e-05 t_comm=117.359834361
+PASS: Case=2 N=10 P=4
+ALL PART 2 CORRECTNESS TESTS PASSED
