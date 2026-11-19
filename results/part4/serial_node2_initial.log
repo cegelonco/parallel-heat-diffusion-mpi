@@ -1,0 +1,30 @@
+TEST: N=512 trial=1
+decomp=serial case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.855308926 t_comp=0.855308926 t_comm=0
+TEST: N=512 trial=2
+decomp=serial case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.608251324 t_comp=0.608251324 t_comm=0
+TEST: N=512 trial=3
+decomp=serial case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.669537443 t_comp=0.669537443 t_comm=0
+TEST: N=1024 trial=1
+decomp=serial case=2 P=1 N=1024 steps=500 r=0.2 T=9.53674316406e-05 t_total=2.6314167 t_comp=2.6314167 t_comm=0
+TEST: N=1024 trial=2
+decomp=serial case=2 P=1 N=1024 steps=500 r=0.2 T=9.53674316406e-05 t_total=2.918684518 t_comp=2.918684518 t_comm=0
+TEST: N=1024 trial=3
+decomp=serial case=2 P=1 N=1024 steps=500 r=0.2 T=9.53674316406e-05 t_total=2.567833109 t_comp=2.567833109 t_comm=0
+TEST: N=2048 trial=1
+decomp=serial case=2 P=1 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=11.432716956 t_comp=11.432716956 t_comm=0
+TEST: N=2048 trial=2
+decomp=serial case=2 P=1 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=8.700378469 t_comp=8.700378469 t_comm=0
+TEST: N=2048 trial=3
+decomp=serial case=2 P=1 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=9.314114808 t_comp=9.314114808 t_comm=0
+TEST: N=4096 trial=1
+decomp=serial case=2 P=1 N=4096 steps=500 r=0.2 T=5.96046447754e-06 t_total=22.233136223 t_comp=22.233136223 t_comm=0
+TEST: N=4096 trial=2
+decomp=serial case=2 P=1 N=4096 steps=500 r=0.2 T=5.96046447754e-06 t_total=21.685124038 t_comp=21.685124038 t_comm=0
+TEST: N=4096 trial=3
+decomp=serial case=2 P=1 N=4096 steps=500 r=0.2 T=5.96046447754e-06 t_total=32.142032508 t_comp=32.142032508 t_comm=0
+TEST: N=8192 trial=1
+decomp=serial case=2 P=1 N=8192 steps=500 r=0.2 T=1.49011611938e-06 t_total=167.843170044 t_comp=167.843170044 t_comm=0
+TEST: N=8192 trial=2
+decomp=serial case=2 P=1 N=8192 steps=500 r=0.2 T=1.49011611938e-06 t_total=163.741472871 t_comp=163.741472871 t_comm=0
+TEST: N=8192 trial=3
+decomp=serial case=2 P=1 N=8192 steps=500 r=0.2 T=1.49011611938e-06 t_total=190.529956797 t_comp=190.529956797 t_comm=0
