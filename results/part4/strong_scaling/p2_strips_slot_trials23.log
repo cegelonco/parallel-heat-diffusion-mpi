@@ -1,0 +1,4 @@
+TEST: P=2 strips slot trial=2
+decomp=strips case=2 P=2 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.139257409 t_comp=0.117874819 t_comm=0.022724038
+TEST: P=2 strips slot trial=3
+decomp=strips case=2 P=2 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.134777852 t_comp=0.118109309 t_comm=0.021155051

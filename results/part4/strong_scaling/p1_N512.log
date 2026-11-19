@@ -1,0 +1,12 @@
+TEST: strips P=1 N=512 trial=1
+decomp=strips case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.292939216 t_comp=0.292735898 t_comm=0.000124732
+TEST: strips P=1 N=512 trial=2
+decomp=strips case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.301026851 t_comp=0.300685954 t_comm=0.000204769999999
+TEST: strips P=1 N=512 trial=3
+decomp=strips case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.284093409 t_comp=0.283866713 t_comm=0.000117958
+TEST: blocks P=1 N=512 trial=1
+decomp=blocks case=2 P=1 N=512 Px=1 Py=1 steps=500 r=0.2 T=0.000381469726562 t_total=0.279792681 t_comp=0.279229721 t_comm=0.000264768
+TEST: blocks P=1 N=512 trial=2
+decomp=blocks case=2 P=1 N=512 Px=1 Py=1 steps=500 r=0.2 T=0.000381469726562 t_total=0.274278246 t_comp=0.273892272 t_comm=0.000270544
+TEST: blocks P=1 N=512 trial=3
+decomp=blocks case=2 P=1 N=512 Px=1 Py=1 steps=500 r=0.2 T=0.000381469726562 t_total=0.270100979 t_comp=0.269818091 t_comm=0.000199632
