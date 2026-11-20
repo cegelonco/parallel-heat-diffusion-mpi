@@ -1,0 +1,1 @@
+decomp=strips case=2 P=5 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=22.983454673 t_comp=0.217232786 t_comm=22.91618305
