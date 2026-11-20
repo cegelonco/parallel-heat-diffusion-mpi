@@ -1,0 +1,24 @@
+TEST: strips P=1 trial=1
+decomp=strips case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.897087166 t_comp=0.896432586 t_comm=0.000439863000001
+TEST: strips P=1 trial=2
+decomp=strips case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.710747352 t_comp=0.709434657 t_comm=0.000326910000001
+TEST: strips P=1 trial=3
+decomp=strips case=2 P=1 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.611106773 t_comp=0.610647698 t_comm=0.000277260999999
+TEST: strips P=2 trial=1
+decomp=strips case=2 P=2 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.459085098 t_comp=0.367883883 t_comm=0.096443539
+TEST: strips P=2 trial=2
+decomp=strips case=2 P=2 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.549552563 t_comp=0.447029586 t_comm=0.11122207
+TEST: strips P=2 trial=3
+decomp=strips case=2 P=2 N=512 steps=500 r=0.2 T=0.000381469726562 t_total=0.417376293 t_comp=0.347114167 t_comm=0.077838106
+TEST: blocks P=1 trial=1
+decomp=blocks case=2 P=1 N=512 Px=1 Py=1 steps=500 r=0.2 T=0.000381469726562 t_total=0.801133795 t_comp=0.800364869 t_comm=0.000531204
+TEST: blocks P=1 trial=2
+decomp=blocks case=2 P=1 N=512 Px=1 Py=1 steps=500 r=0.2 T=0.000381469726562 t_total=0.709218469 t_comp=0.708525203 t_comm=0.000509719999997
+TEST: blocks P=1 trial=3
+decomp=blocks case=2 P=1 N=512 Px=1 Py=1 steps=500 r=0.2 T=0.000381469726562 t_total=0.70058607 t_comp=0.700020952 t_comm=0.000385265000001
+TEST: blocks P=2 trial=1
+decomp=blocks case=2 P=2 N=512 Px=1 Py=2 steps=500 r=0.2 T=0.000381469726562 t_total=0.447650822 t_comp=0.369722665 t_comm=0.089087721
+TEST: blocks P=2 trial=2
+decomp=blocks case=2 P=2 N=512 Px=1 Py=2 steps=500 r=0.2 T=0.000381469726562 t_total=0.438107967 t_comp=0.371483859 t_comm=0.090150786
+TEST: blocks P=2 trial=3
+decomp=blocks case=2 P=2 N=512 Px=1 Py=2 steps=500 r=0.2 T=0.000381469726562 t_total=0.446760017 t_comp=0.33752922 t_comm=0.110263008
