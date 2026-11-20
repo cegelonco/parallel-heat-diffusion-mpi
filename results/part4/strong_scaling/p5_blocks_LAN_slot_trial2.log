@@ -1,0 +1,2 @@
+[heat-nodel:02514] plm:rsh: Warning: setpgid(2518,2518) failed in parent with errno=Permission denied(13)
+decomp=blocks case=2 P=5 N=512 Px=1 Py=5 steps=500 r=0.2 T=0.000381469726562 t_total=12.948113317 t_comp=0.121508609 t_comm=12.880968612

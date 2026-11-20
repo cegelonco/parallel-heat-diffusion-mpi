@@ -1,0 +1,31 @@
+--------------------------------------------------------------------------
+ORTE has lost communication with a remote daemon.
+
+  HNP daemon   : [[36409,0],0] on node heat-nodel
+  Remote daemon: [[36409,0],2] on node 192.168.20.155
+
+This is usually due to either a failure of the TCP network
+connection to the node, or possibly an internal failure of
+the daemon itself. We cannot recover from this failure, and
+therefore will terminate the job.
+--------------------------------------------------------------------------
+mpirun: abort is already in progress...hit ctrl-c again to forcibly terminate
+
+mpirun: Forwarding signal 18 to job
+[heat-nodel:02243] *** Process received signal ***
+[heat-nodel:02243] Signal: Segmentation fault (11)
+[heat-nodel:02243] Signal code: Address not mapped (1)
+[heat-nodel:02243] Failing at address: (nil)
+[heat-nodel:02243] [ 0] /lib/x86_64-linux-gnu/libc.so.6(+0x45330)[0x72727f445330]
+[heat-nodel:02243] [ 1] /lib/x86_64-linux-gnu/libpmix.so.2(PMIx_Finalize+0x5b5)[0x72727c857745]
+[heat-nodel:02243] [ 2] /usr/lib/x86_64-linux-gnu/openmpi/lib/openmpi3/mca_pmix_ext3x.so(ext3x_client_finalize+0x38a)[0x72727ceacd4a]
+[heat-nodel:02243] [ 3] /usr/lib/x86_64-linux-gnu/openmpi/lib/openmpi3/mca_ess_hnp.so(+0x5574)[0x72727f61b574]
+[heat-nodel:02243] [ 4] /usr/lib/x86_64-linux-gnu/openmpi/lib/openmpi3/mca_ess_hnp.so(+0x5618)[0x72727f61b618]
+[heat-nodel:02243] [ 5] /lib/x86_64-linux-gnu/libevent_core-2.1.so.7(+0x1f280)[0x72727f748280]
+[heat-nodel:02243] [ 6] /lib/x86_64-linux-gnu/libevent_core-2.1.so.7(event_base_loop+0x4af)[0x72727f749f8f]
+[heat-nodel:02243] [ 7] mpirun(+0x12f4)[0x6442735dc2f4]
+[heat-nodel:02243] [ 8] /lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca)[0x72727f42a1ca]
+[heat-nodel:02243] [ 9] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b)[0x72727f42a28b]
+[heat-nodel:02243] [10] mpirun(+0x1415)[0x6442735dc415]
+[heat-nodel:02243] *** End of error message ***
+timeout: the monitored command dumped core
