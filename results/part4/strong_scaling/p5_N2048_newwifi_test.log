@@ -1,0 +1,11 @@
+--------------------------------------------------------------------------
+WARNING: Open MPI failed to TCP connect to a peer MPI process.  This
+should not happen.
+
+Your Open MPI job may now hang or fail.
+
+  Local host: heat-node2
+  PID:        12595
+  Message:    connect() to 192.168.1.45:1024 failed
+  Error:      Operation now in progress (115)
+--------------------------------------------------------------------------

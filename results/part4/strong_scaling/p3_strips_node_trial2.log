@@ -1,0 +1,22 @@
+--------------------------------------------------------------------------
+ORTE has lost communication with a remote daemon.
+
+  HNP daemon   : [[33660,0],0] on node heat-nodel
+  Remote daemon: [[33660,0],1] on node 100.78.83.28
+
+This is usually due to either a failure of the TCP network
+connection to the node, or possibly an internal failure of
+the daemon itself. We cannot recover from this failure, and
+therefore will terminate the job.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+WARNING: Open MPI failed to TCP connect to a peer MPI process.  This
+should not happen.
+
+Your Open MPI job may now hang or fail.
+
+  Local host: heat-nodel
+  PID:        1419
+  Message:    connect() to 100.78.83.28:1024 failed
+  Error:      Operation now in progress (115)
+--------------------------------------------------------------------------

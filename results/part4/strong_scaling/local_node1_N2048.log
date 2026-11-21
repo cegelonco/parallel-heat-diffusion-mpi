@@ -1,0 +1,24 @@
+TEST: strips P=1 N=2048 trial=1
+decomp=strips case=2 P=1 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=5.296179133 t_comp=5.295304135 t_comm=0.000384942999999
+TEST: strips P=1 N=2048 trial=2
+decomp=strips case=2 P=1 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=5.152025755 t_comp=5.151362723 t_comm=0.000418299000004
+TEST: strips P=1 N=2048 trial=3
+decomp=strips case=2 P=1 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=5.338968949 t_comp=5.338245428 t_comm=0.000431298000003
+TEST: strips P=2 N=2048 trial=1
+decomp=strips case=2 P=2 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=3.018500122 t_comp=2.965176289 t_comm=0.20730146
+TEST: strips P=2 N=2048 trial=2
+decomp=strips case=2 P=2 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=2.890159306 t_comp=2.835245101 t_comm=0.199646658
+TEST: strips P=2 N=2048 trial=3
+decomp=strips case=2 P=2 N=2048 steps=500 r=0.2 T=2.38418579102e-05 t_total=3.025447231 t_comp=2.975399639 t_comm=0.196999637
+TEST: blocks P=1 N=2048 trial=1
+decomp=blocks case=2 P=1 N=2048 Px=1 Py=1 steps=500 r=0.2 T=2.38418579102e-05 t_total=5.318905864 t_comp=5.317541964 t_comm=0.001090429
+TEST: blocks P=1 N=2048 trial=2
+decomp=blocks case=2 P=1 N=2048 Px=1 Py=1 steps=500 r=0.2 T=2.38418579102e-05 t_total=5.690833643 t_comp=5.689829383 t_comm=0.000764551000001
+TEST: blocks P=1 N=2048 trial=3
+decomp=blocks case=2 P=1 N=2048 Px=1 Py=1 steps=500 r=0.2 T=2.38418579102e-05 t_total=5.304053625 t_comp=5.302900909 t_comm=0.000901664000001
+TEST: blocks P=2 N=2048 trial=1
+decomp=blocks case=2 P=2 N=2048 Px=1 Py=2 steps=500 r=0.2 T=2.38418579102e-05 t_total=3.894699299 t_comp=3.812413869 t_comm=1.227708668
+TEST: blocks P=2 N=2048 trial=2
+decomp=blocks case=2 P=2 N=2048 Px=1 Py=2 steps=500 r=0.2 T=2.38418579102e-05 t_total=3.717432181 t_comp=3.53531811 t_comm=0.282177809
+TEST: blocks P=2 N=2048 trial=3
+decomp=blocks case=2 P=2 N=2048 Px=1 Py=2 steps=500 r=0.2 T=2.38418579102e-05 t_total=3.037313353 t_comp=2.92147811 t_comm=0.131258879

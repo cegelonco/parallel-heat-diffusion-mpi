@@ -1,0 +1,1 @@
+decomp=blocks case=2 P=5 N=8192 Px=1 Py=5 steps=500 r=0.2 T=1.49011611938e-06 t_total=600.132769516 t_comp=54.571175882 t_comm=584.564703055
