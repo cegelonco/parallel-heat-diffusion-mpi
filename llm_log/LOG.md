@@ -1,3 +1,21 @@
+## Original ChatGPT Conversation
+
+Tool: ChatGPT (OpenAI)
+Project: Parallel Heat Diffusion with MPI
+Transcript: https://chatgpt.com/share/6b01b95a-8abc-83eb-8255-a24c3ec52e2e
+
+This link provides access to the original project
+conversation, including prompts and assistant responses.
+
+The reconstructed interaction records below provide
+an additional overview of the development process.
+
+
+
+
+
+
+
 # LLM interaction log — Parallel 2D Heat Diffusion with MPI over Tailscale
 
 > **Status: retrospective reconstruction; NOT yet a complete verbatim transcript.**
