@@ -1,0 +1,4 @@
+node,cpu,physical_cores,logical_processors,vm_cores,vm_ram_GiB,integrated_gpu,dedicated_gpu,median_1thread_GBps,median_2threads_GBps,best_1thread_GBps,best_2threads_GBps,optimistic_1thread_step_ms,optimistic_2threads_step_ms
+node1,i7-4710HQ,4,8,2,3.8,Intel HD 4600,NVIDIA GTX 860M,11.660,14.282,12.388,14.472,86.657,74.178
+node2,i7-10710U,6,12,2,3.8,Intel UHD,NVIDIA GTX 1650 Max-Q,7.838,8.906,8.835,9.444,121.505,113.668
+node3,i7-1165G7,4,8,2,3.8,Intel Iris Xe,None reported,9.047,16.165,10.093,17.275,106.356,62.141
